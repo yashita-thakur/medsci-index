@@ -1,0 +1,14 @@
+### December 31, 2026
+-   Note: Updating this archive page after a few months away because I've been focused completely on medical school and my first internal exam is coming up on January 12.
+-   I've been packed with studying and everything around it.
+-   I also still need to update the Antimicrobial resistance tracker with the latest PDF (the 2025 update I got after joining med school), which is going to take some time, so I'm planning to tackle that in May during my summer holidays.
+-   In the meantime, this is how far my "Letter to the Editor" has come:
+-   **IJTB 1446** - *"Comment on: AI-assisted chest X-ray screening for tuberculosis in resource-limited settings: Reflections on a recent multi-centre study from Chhattisgarh"*
+-   A Letter to the Editor in the *Indian Journal of Tuberculosis*.
+-   Today I finished reviewing the proof, resolved both author/email queries (Q1 and Q2), checked the proof PDF, and submitted the proof.
+-   Let's see how the final publication goes from here.
+-   Proof Central submitted (read-only / Validation): Both queries (`Q1` and `Q2`) marked **Updated** (`0` remaining under **Update Needed**).
+-   Proof PDF verified: Reviewed the `IJTB-1446.pdf` layout prior to submission.
+-   I changed the name of the file to something else so that I can find it faster.
+<img width="1917" height="956" alt="proof_date" src="https://github.com/user-attachments/assets/a9912fcd-bab3-41c5-9d94-d62a56afb249" />
+<img width="1917" height="976" alt="proof_tb_date_2" src="https://github.com/user-attachments/assets/c9a50791-d48b-4776-816f-8c0861250767" />
