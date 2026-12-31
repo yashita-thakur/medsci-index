@@ -16,5 +16,6 @@
 <img width="1347" height="971" alt="image" src="https://github.com/user-attachments/assets/0a31f621-38b3-4168-8fdd-beaaaa435547" />
 - Also:
 <img width="1892" height="897" alt="image" src="https://github.com/user-attachments/assets/76a461fa-5ba1-4837-a11a-9e48a38b53cc" />
-
+- Decision letter:
+<img width="1627" height="855" alt="image" src="https://github.com/user-attachments/assets/3e0bd6de-9e5e-4cf8-b681-bbe4aef5a146" />
 
